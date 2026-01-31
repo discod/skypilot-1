@@ -25,6 +25,7 @@ from sky.clouds.kubernetes import Kubernetes
 from sky.clouds.lambda_cloud import Lambda
 from sky.clouds.nebius import Nebius
 from sky.clouds.oci import OCI
+from sky.clouds.packet import Packet
 from sky.clouds.paperspace import Paperspace
 from sky.clouds.primeintellect import PrimeIntellect
 from sky.clouds.runpod import RunPod
@@ -46,6 +47,7 @@ __all__ = [
     'GCP',
     'Lambda',
     'DO',
+    'Packet',
     'Paperspace',
     'PrimeIntellect',
     'SCP',
